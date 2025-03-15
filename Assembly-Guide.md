@@ -100,4 +100,4 @@ Go ahead and solder all the 3 Transistors in place then snip off the legs.
 
 ## LEDs
 
-The LEDs are next. It's important to put the legs into the correct holes. The longer leg is the Positive side, and this goes in the hole with the Round pad. The shorter Negative side leg goes into the Square hole [ Link to meme ].
+The LEDs are next. It's important to put the legs into the correct holes. The longer leg is the Positive side, and this goes in the hole with the Round pad. The shorter Negative side leg goes into the [Square hole](https://i.makeagif.com/media/12-01-2022/4LGdXq.gif).
