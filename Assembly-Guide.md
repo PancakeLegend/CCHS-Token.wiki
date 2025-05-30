@@ -14,7 +14,7 @@ Wear protective glasses when soldering and cutting the legs of components. The l
 
 ## In the kit
 
-Annotated Photo
+![470Ω Resistor](https://github.com/PancakeLegend/CCHS-Token/blob/main/Wiki%20Images/Kit%20Contents%2001.png)
 
 CCHS Token v1-3 circuit board (PCB)
 3x 10k Ω Resistor (The blue ones)
@@ -22,7 +22,7 @@ CCHS Token v1-3 circuit board (PCB)
 3x LEDs
 3x 100uF Capacitor
 3x 2N3904 Transitor
-1x AA Battery Caddy
+Red and Black Wires
 
 ## Required tools
 
