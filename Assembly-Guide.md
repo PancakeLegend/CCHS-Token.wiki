@@ -32,12 +32,9 @@ Soldering iron
 - Wet sponge / brass wool
 - Safety glasses
 - Exhaust fan
-
-A workbench or something to protect your table (a wooden chopping block is fine).
-
-Multimeter
-
-Side cutters
+- A workbench or something to protect your table (a wooden chopping block is fine).
+- Multimeter (Optional)
+- Side cutters
 
 ## Let's get started!
 
