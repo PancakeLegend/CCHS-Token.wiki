@@ -57,7 +57,7 @@ If you want to just get right into soldering, we can skip a lot of this step. Us
 | R6  | **330Ω** |
 
 
-Forf the thorough among you, or those just wanting to learn a little more we can identify the value of the resistors so we know where to put them. To do this, we'll use a multimeter.
+If you want to learn just a little more, we can identify the value of the resistors using a multimeter.
 
 Set your multimeter to the resistance mode. Resistance is measured in Ohms and is represented using the Ω symbol (Greek Omega). Rotate the selector of the multimeter to the Ω symbol and you're set.
 
