@@ -69,8 +69,6 @@ Note that the values may not be exactly the values in the chart, they'll probabl
 
 After inserting each resistor, flip the board over and bend the legs out slightly to keep it in place.
 
-Picture
-
 You can insert all the resistors first, then solder them all at once. Alternatively, you can solder in one resistor at a time while you go. In either case, it will be easiest if you cut off the legs with the side cutter after you solder each resistor so they don't get in the way.
 
 ## Capacitors
