@@ -18,17 +18,12 @@ Wear protective glasses when soldering and cutting the legs of components. The l
 
 CCHS Token v1-3 circuit board (PCB)
 
-3x 10k Ω Resistor (The blue ones)
-
-3x 330 Ω Resistor (The brown ones)
-
-3x LEDs
-
-3x 100uF Capacitor
-
-3x 2N3904 Transitor
-
-Red and Black Wires
+- 3x 10k Ω Resistor (The blue ones)
+- 3x 330 Ω Resistor (The brown ones)
+- 3x LEDs
+- 3x 100uF Capacitor
+- 3x 2N3904 Transitor
+- Red and Black Wires
 
 ## Required tools
 
