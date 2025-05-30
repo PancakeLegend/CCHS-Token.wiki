@@ -16,8 +16,7 @@ Wear protective glasses when soldering and cutting the legs of components. The l
 
 ![470Ω Resistor](https://github.com/PancakeLegend/CCHS-Token/blob/main/Wiki%20Images/Kit%20Contents%2001.png)
 
-CCHS Token v1-3 circuit board (PCB)
-
+- CCHS Token v1-3 circuit board (PCB)
 - 3x 10k Ω Resistor (The blue ones)
 - 3x 330 Ω Resistor (The brown ones)
 - 3x LEDs
