@@ -26,8 +26,7 @@ Wear protective glasses when soldering and cutting the legs of components. The l
 
 ## Required tools
 
-Soldering iron
-
+- Soldering iron
 - Solder
 - Wet sponge / brass wool
 - Safety glasses
