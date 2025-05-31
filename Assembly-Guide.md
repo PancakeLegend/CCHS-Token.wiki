@@ -39,7 +39,7 @@ Wear protective glasses when soldering and cutting the legs of components. The l
 
 The order of assembly is designed so for ease of soldering. The components closest to the board are easiest to assemble when the board can sit flat on the table when upside down. With that in mind, let's start with the resistors.
 
-## Resistors
+## 1. Resistors
 
 If you want to just get right into soldering, we can skip a lot of this step. Usually you would use a multimeter to test the resistance of a resistor, or read the coloured bars. In this case however we've just selected Blue resistors for the 10k Ω and Brown for the 330 Ω resistors to make identification super simple. You're welcome!
 
@@ -71,7 +71,7 @@ After inserting each resistor, flip the board over and bend the legs out slightl
 
 You can insert all the resistors first, then solder them all at once. Alternatively, you can solder in one resistor at a time while you go. In either case, it will be easiest if you cut off the legs with the side cutter after you solder each resistor so they don't get in the way.
 
-## Capacitors
+## 2. Capacitors
 
 The capacitors go in the locations marked **C1**, **C2**, and **C3** which are marked with the Capacitor symbol. These Capactors have a polarity, so it's important to insert the legs in the right holes. 
 
@@ -82,7 +82,7 @@ On the side of the Capactor you should be able to see a white stripe with a (-) 
 Go ahead and solder all the Capactors in place then snip off the legs.
 
 
-## Transistors
+## 3. Transistors
 
 
 The Transistors are the components with 3 legs. The holes for the legs are spread slightly wider to make them easier to solder.
@@ -92,6 +92,20 @@ Make sure that the flat side of the Transistor matches the symbol on the PCB.
 Go ahead and solder all the 3 Transistors in place then snip off the legs.
 
 
-## LEDs
+## 4. LEDs
 
 The LEDs are next. It's important to put the legs into the correct holes. The longer leg is the Positive side, and this goes in the hole with the Round pad. The shorter Negative side leg goes into the [Square hole](https://i.makeagif.com/media/12-01-2022/4LGdXq.gif).
+
+## 5. Wires
+
+Solder the wires into place holes marked Batt (on the back side). The Red wire goes into the pad marked (+) and the black wire to the pad marked (-).
+
+## 6. Power!
+
+Now it's time to connect your CCHS Token to power. You can use either a battery or the power supply that we have at the space. 
+
+The circuit was originally designed for 5v, but can work across a range down to 3v. I've not tested the upper limit yet, let me add that to my list of things to do.
+
+## Contratulations!
+
+With any luck, you now have a blinking CCHS Token. I hope you had fun along the way and maybe learned something.
