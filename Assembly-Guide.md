@@ -77,8 +77,6 @@ The capacitors go in the locations marked **C1**, **C2**, and **C3** which are m
 
 On the side of the Capactor you should be able to see a white stripe with a (-) symbol. This is the negative side and the leg on this side needs to go into the hole with the Square pad.
 
-**Annotated image from the Stylophone Project**
-
 Go ahead and solder all the Capactors in place then snip off the legs.
 
 
