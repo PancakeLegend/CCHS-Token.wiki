@@ -106,6 +106,6 @@ Now it's time to connect your CCHS Token to power. You can use either a battery 
 
 The circuit was originally designed for 5v, but can work across a range down to 3v. I've not tested the upper limit yet, let me add that to my list of things to do.
 
-## Contratulations!
+## Congratulations!
 
 With any luck, you now have a blinking CCHS Token. I hope you had fun along the way and maybe learned something.
