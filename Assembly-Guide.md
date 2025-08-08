@@ -2,6 +2,8 @@ Thanks for purchasing a CCHS Token soldering kit! Maybe this is a short little m
 
 Assembly time: 20-25 minutes
 
+![Completed Token](https://github.com/PancakeLegend/CCHS-Token/blob/main/Wiki%20Images/CCHS%20Token.jpg)
+
 ## Assumed knowledge
 
 If you haven't soldered before, don't worry. While it could be helpful if you have some experience, this is a great first soldering project with easy to solder components.
